@@ -1,0 +1,271 @@
+STABILIS SOFTWARE LICENCE, NON-DISCLOSURE AND PROFESSIONAL USE AGREEMENT
+
+Stabilis
+Software Version 0.75
+
+Copyright (c) 2026 Vladimir Kichukov
+All Rights Reserved.
+
+IMPORTANT NOTICE
+
+BY CLICKING "I ACCEPT", INSTALLING, COPYING, ACCESSING, OPENING, RUNNING, OR USING THE SOFTWARE, YOU CONFIRM THAT YOU HAVE READ, UNDERSTOOD, AND AGREED TO THIS AGREEMENT.
+
+IF YOU DO NOT AGREE, DO NOT INSTALL, ACCESS, COPY, RUN, OR USE THE SOFTWARE. CANCEL THE INSTALLATION AND DELETE ALL COPIES IN YOUR POSSESSION.
+
+1. DEFINITIONS
+
+"Developer" means Vladimir Kichukov.
+
+"Software" means Stabilis, including all source code, object code, compiled binaries, executable files, installers, algorithms, calculation methods, engineering logic, assumptions, formulas, user interfaces, UI and UX designs, documentation, screenshots, demonstrations, test data, test results, performance data, technical architecture, design materials, and related materials supplied to the User.
+
+"Software" also includes any correction, development build, update, replacement, or additional material subsequently supplied by the Developer under this Agreement, unless it is expressly supplied under a different licence.
+
+"Third-Party Components" means software, libraries, runtimes, frameworks, fonts, data files, or other materials included with, used by, or distributed with the Software in which copyright or other rights are owned by a person other than the Developer.
+
+"Third-Party Licences" means the separate licence terms governing Third-Party Components, as identified in the Third-Party Notices supplied with the Software.
+
+"Third-Party Notices" means the document titled THIRD_PARTY_NOTICES, together with any licence, notice, copyright, attribution, or acknowledgement files supplied within the Software distribution.
+
+"User" means the individual expressly authorised by the Developer to receive, install, access, or use the Software.
+
+"Output" means any calculation, result, diagram, report, warning, exported data, or other information produced by the Software.
+
+"Live Project" means work capable of informing an actual engineering, lifting, construction, ground-bearing, safety, commercial, or operational decision.
+
+"Confidential Information" means the Software and all non-public technical, commercial, development, testing, design, and feedback information associated with it, excluding Third-Party Components and related information to the extent that they are lawfully public or their Third-Party Licences permit their disclosure.
+
+2. INDIVIDUAL LICENCE
+
+The Software is licensed only to the individually authorised User.
+
+Subject to compliance with this Agreement, the Developer grants the User a limited, personal, revocable, non-exclusive, non-transferable, and non-sublicensable licence to install and use the Software for evaluation, professional work, internal business activities, and as a supporting calculation tool in Live Projects.
+
+The User may use the Software when performing work for an employer or client, including on employer-owned equipment, but only the individually authorised User may install, access, copy, or operate it.
+
+An employer, client, colleague, contractor, company, organisation, or other person does not acquire any licence, ownership, assignment, interest, or right to access the Software because the User performs work for them or uses their equipment.
+
+The User confirms that they have no authority to assign, transfer, claim, or create rights in the Software on behalf of an employer, client, company, organisation, or third party.
+
+If an employment contract, company policy, client obligation, confidentiality duty, or professional obligation may conflict with this Agreement, the User must notify the Developer before installing or using the Software.
+
+Each additional person requiring access must be separately authorised by the Developer.
+
+The Developer may revoke this licence at any time by giving notice to the User. Revocation does not affect the project-record retention permission in section 15 or any rights independently granted under a Third-Party Licence in respect of a Third-Party Component.
+
+3. SUPPORTING CALCULATION TOOL
+
+Stabilis is a supporting calculation and decision-support tool under active development.
+
+The Software must never be used as a substitute for, or to bypass, manufacturer-approved software, current manufacturer load charts and capacity information, manufacturer instructions and technical documentation, official equipment specifications, applicable standards and codes of practice, site-specific risk assessments and lifting plans, professional judgement, or legally required procedures.
+
+Where required manufacturer information or another authoritative resource is unavailable, the Software must not be used to fill that information gap and an operation must not proceed in reliance on Stabilis.
+
+The Software may contain defects, incomplete functionality, incorrect assumptions, calculation errors, or unexpected behaviour.
+
+4. OWNERSHIP
+
+Except for Third-Party Components, the Software and all associated intellectual property rights remain the sole and exclusive property of the Developer.
+
+Third-Party Components are owned by their respective copyright holders or licensors. No ownership of a Third-Party Component is claimed by or transferred to the Developer, except to the extent the Developer owns a separate contribution to that component.
+
+No ownership, assignment, transfer, joint ownership, employer right, company right, work-made-for-hire right, moral-right waiver, or other proprietary interest in the Developer's proprietary materials is transferred to the User, their employer, client, organisation, or any third party.
+
+All copyrights, trade secrets, know-how, methods, calculation models, engineering logic, designs, documentation, and other intellectual property rights owned by the Developer are reserved by the Developer.
+
+Receipt, installation, testing, discussion, review, feedback, or access to the Software does not create any ownership claim by the User, their employer, client, organisation, or any third party in the Developer's proprietary materials.
+
+Use of employer-owned equipment or work on an employer or client project does not give that employer or client any ownership, licence, assignment, interest, or claim in the Developer's proprietary materials.
+
+4A. THIRD-PARTY COMPONENTS
+
+The Software includes Third-Party Components identified in the Third-Party Notices. Each Third-Party Component is provided under its applicable Third-Party Licence and not under the proprietary licence granted in section 2, except that this Agreement continues to govern the Stabilis application and the Developer's proprietary materials as a whole.
+
+The User may exercise any right expressly granted by an applicable Third-Party Licence in relation to the relevant Third-Party Component. Nothing in this Agreement is intended to remove, reduce, restrict, revoke, or contradict such a right.
+
+If a term of this Agreement conflicts with a Third-Party Licence, the Third-Party Licence controls only in relation to the relevant Third-Party Component and only to the extent of the conflict. The remainder of this Agreement continues to apply to Stabilis and the Developer's proprietary materials.
+
+Third-Party Licences do not grant any right to Stabilis source code, algorithms, engineering logic, user interfaces, documentation, branding, or other proprietary materials merely because Stabilis uses or is distributed with a Third-Party Component.
+
+The Third-Party Notices and all copyright, attribution, and licence notices supplied with the Software form part of the distribution and must not be removed.
+
+5. NO SAFETY DETERMINATION
+
+The Software does not inspect any machine, equipment, load, ground, site, environment, or lifting arrangement; verify the accuracy or completeness of inputs; prepare or approve a lifting plan; validate equipment suitability or capacity; certify compliance; replace a competent person, engineer, lift planner, or supervisor; or determine that an operation is safe to proceed.
+
+No Output constitutes engineering approval, professional certification, permission to proceed, or a declaration that an operation is safe.
+
+A displayed result such as "criterion met", "PASS", or an acceptable calculated utilisation means only that the identified mathematical criterion was satisfied using the entered and derived information. It does not establish the overall safety, suitability, feasibility, or regulatory compliance of the operation.
+
+6. MANDATORY INDEPENDENT VERIFICATION
+
+Before an Output is used to inform a Live Project, a suitably competent and authorised person must independently verify and accept every relevant input, unit, assumption, derived value, machine and equipment configuration, calculation method, Output, warning, limitation, validation message, manufacturer load chart, instruction, specification, applicable standard, legal requirement, ground condition, environmental condition, and site condition.
+
+Verification must use appropriate authoritative information and a method independent of sole reliance on Stabilis.
+
+If verification cannot be completed, authoritative information is unavailable, or a discrepancy remains unresolved, the Output must not be used and the operation must not proceed in reliance on the Software.
+
+7. RETAINED PROFESSIONAL AND OPERATIONAL RESPONSIBILITY
+
+The User, their employer, crane user, lift planner, competent person, engineer, supervisor, and other applicable dutyholders retain responsibility for planning, risk assessment, verification, approval, supervision, and execution.
+
+The final decision whether and how an operation proceeds must be made by the relevant competent and authorised persons.
+
+The Software does not make that decision and does not assume or replace any statutory, contractual, operational, or professional duty.
+
+8. PROJECT OUTPUTS
+
+The User may share independently verified project reports and Outputs with an employer, client, or project participant who has a legitimate need to receive them for the relevant project.
+
+Recipients must be informed that Outputs are supporting information and must not be relied upon without appropriate independent verification.
+
+This permission does not allow the User to share the Software, installer, access credentials, source code, algorithms, Confidential Information, or screenshots or demonstrations of non-public functionality. This restriction does not limit rights independently granted under a Third-Party Licence in relation to a Third-Party Component.
+
+9. CONFIDENTIALITY
+
+The Developer's proprietary Software and all Confidential Information are confidential.
+
+The User must take reasonable measures to protect Confidential Information and must not disclose, publish, upload, demonstrate, copy, distribute, or make it available to another person without the Developer's prior written permission.
+
+Confidentiality does not apply to information the User can demonstrate was lawfully public, already lawfully known without restriction, independently developed without using the Software, lawfully received from an authorised third party, or permitted to be disclosed under an applicable Third-Party Licence.
+
+Disclosure required by law or a binding court or regulatory order is permitted only to the minimum required extent and, where lawful, after prompt notice to the Developer.
+
+10. PROHIBITED ACTIONS
+
+Except to the extent expressly permitted by an applicable Third-Party Licence solely in relation to the relevant Third-Party Component, the User must not:
+
+- copy the Software except as strictly necessary for an authorised installation or protected backup
+- provide another person with access to the Software
+- distribute, sublicense, sell, lease, lend, transfer, commercially exploit, or otherwise make the Software available to another person
+- upload the Software to any public or private repository, shared drive, cloud storage, or other location accessible by an unauthorised person
+- share installers, access credentials, source code, screenshots, demonstrations, or other Confidential Information
+- modify, adapt, merge, translate, or create derivative works
+- remove copyright, ownership, confidentiality, attribution, or licence notices
+- publicly benchmark, publish, review, demonstrate, or discuss non-public functionality without the Developer's written permission
+- use the Software or Confidential Information to develop or assist a competing product
+- use an Output as the sole or unverified basis for a Live Project
+- treat an Output as certification, approval, or confirmation of safety
+
+Reverse engineering, decompilation, disassembly, observation, study, or testing of the Developer's proprietary materials is prohibited except to the extent that such restriction is prohibited by applicable law. This prohibition does not restrict any right that an applicable Third-Party Licence expressly grants in relation to a Third-Party Component.
+
+11. FEEDBACK
+
+The User may provide comments, suggestions, bug reports, ideas, or other feedback.
+
+Unless separately agreed in writing, the Developer may use feedback without restriction, payment, attribution, approval, or obligation.
+
+Feedback does not give the User, their employer, client, organisation, or any third party any ownership, licence, royalty, control, approval right, or claim over the Software or any future version.
+
+The User must not provide feedback containing confidential information, trade secrets, proprietary materials, documents, code, or intellectual property belonging to an employer, client, or third party.
+
+12. NO WARRANTY OR SUPPORT
+
+The Software is supplied "AS IS" and "AS AVAILABLE".
+
+To the fullest extent permitted by law, no representation or warranty is given regarding accuracy, completeness, reliability, engineering correctness, fitness for purpose, safety, regulatory compliance, availability, continued development, technical support, updates, compatibility, or preservation of saved-project compatibility.
+
+The Developer is not obliged to investigate, correct, maintain, update, support, or continue providing the Software.
+
+Third-Party Components are additionally subject to the warranty disclaimers and liability limitations contained in their applicable Third-Party Licences.
+
+13. USER RESPONSIBILITY AND LIMITATION OF LIABILITY
+
+The Software is supplied solely as a supporting calculation and decision-support tool. The Developer does not plan, approve, supervise, control, or carry out any lifting, engineering, construction, or other operation.
+
+The User and the relevant competent persons and dutyholders retain responsibility for all information entered into the Software, all assumptions and configurations, independent verification of every Output, compliance with manufacturer information and applicable requirements, and every decision whether and how an operation proceeds.
+
+The use of the Software, production of an Output, or occurrence of an accident, injury, death, loss, or equipment failure following such use does not by itself establish responsibility or liability on the part of the Developer.
+
+To the fullest extent permitted by law, the Developer shall not be responsible or liable for any accident, death, personal injury, equipment failure, incorrect decision, loss, damage, cost, claim, business interruption, financial loss, or other consequence arising from or connected with:
+
+- use, misuse, or inability to use the Software
+- reliance on an Output without complete independent verification
+- inaccurate, incomplete, outdated, or incorrectly entered information
+- an incorrect unit, assumption, machine configuration, or interpretation
+- failure to follow a warning or resolve a discrepancy
+- use by a person lacking appropriate competence or authority
+- use contrary to manufacturer-approved information, current load charts, official documentation, applicable standards, legislation, risk assessments, lifting plans, or professional judgement
+- use of the Software as a substitute for an authoritative source or competent person
+- any decision, approval, supervision, or operation controlled by the User or another dutyholder
+
+These exclusions apply whether a claim is made in contract, tort, negligence, breach of statutory duty, misrepresentation, or otherwise.
+
+Nothing in this Agreement creates an admission of responsibility or liability by the Developer.
+
+Nothing in this Agreement excludes or limits any liability, but only to the extent that such liability cannot lawfully be excluded or limited.
+
+14. SECURITY AND INCIDENTS
+
+The User must take reasonable technical and organisational measures to prevent unauthorised access, copying, disclosure, distribution, or loss.
+
+The User must promptly notify the Developer of any actual or suspected unauthorised access, disclosure, copying, loss, or security incident involving the Software or Confidential Information.
+
+15. TERMINATION AND REVOCATION
+
+This Agreement continues until terminated or the individual licence is revoked by the Developer.
+
+The Developer may revoke the licence at any time and may terminate it immediately where the User breaches this Agreement.
+
+Upon termination, revocation, or written request, the User must immediately stop using the Software, uninstall it, delete all operational copies, return or destroy related Confidential Information as requested, and confirm completion in writing if requested.
+
+One inaccessible archival copy and verified project records may be retained only where reasonably required by law, regulation, insurance, audit, or professional record-retention duties.
+
+Retained material remains confidential, must be securely protected, and must not be used to continue operating the Software.
+
+Ownership, confidentiality, prohibited-use, feedback, liability, security, enforcement, and record-retention provisions survive termination or revocation. Rights and obligations arising under a Third-Party Licence continue in accordance with that Third-Party Licence.
+
+16. INJUNCTIVE RELIEF
+
+The User acknowledges that unauthorised disclosure, distribution, copying, or misuse may cause irreparable harm to the Developer.
+
+The Developer may seek urgent interim, injunctive, or equitable relief in addition to any other available remedy.
+
+17. INTENDED FUTURE PUBLIC RELEASE
+
+Subject to completion of the Software as determined solely by the Developer, the Developer currently intends, at their sole discretion, to make an official future public release of Stabilis available free of charge.
+
+This statement records the Developer's present intention only. It is not a promise, offer, guarantee, warranty, or legally binding commitment.
+
+The Developer is not obliged to complete the Software, release it publicly, release it by any particular date, release it free of charge, include any particular functionality, continue developing or supporting it, or release it under the same terms as this Agreement.
+
+The Developer may change, postpone, suspend, or withdraw the intended public release or change its proposed price or licensing terms at any time.
+
+The User must not rely upon the possibility of a future public release or incur costs, commitments, or obligations in expectation of it.
+
+Until the Developer formally publishes an official public version under an identified public licence, the Software supplied under this Agreement remains confidential and subject to this Agreement.
+
+Any future public release may be supplied under a separate licence selected solely by the Developer. Availability free of charge does not mean that the Software is open source, free from copyright, unrestricted, or available without licence conditions.
+
+A future public release does not retrospectively remove the confidentiality or licence restrictions applying to development, evaluation, or other non-public versions previously supplied to the User.
+
+18. GOVERNING LAW
+
+This Agreement is governed by the laws of England and Wales.
+
+The courts of England and Wales have exclusive jurisdiction, except that the Developer may seek urgent interim relief from another court having authority to grant it.
+
+19. GENERAL
+
+If any provision is found invalid or unenforceable, it shall be limited or removed only to the minimum necessary and the remaining provisions shall continue in effect.
+
+Failure to enforce a provision is not a waiver.
+
+The User may not assign or transfer this Agreement.
+
+No third party has any right to enforce this Agreement under the Contracts (Rights of Third Parties) Act 1999.
+
+Any amendment must be agreed in writing by the Developer and User.
+
+This Agreement constitutes the entire agreement concerning access to and use of the Software. No rights are granted except those expressly stated in this Agreement or in an applicable Third-Party Licence in relation to a Third-Party Component.
+
+20. NOTICES
+
+Licence permissions, revocations, and legal notices relating to the Developer's proprietary materials must be delivered using contact details separately designated by the Developer in writing.
+
+Third-Party Notices are supplied with the Software and may also be viewed from the application's Licence or Help menu.
+
+21. ACCEPTANCE
+
+By clicking "I Accept", installing, copying, accessing, opening, running, or using the Software, the User agrees personally to this Agreement.
+
+The User confirms that they understand Stabilis is a supporting calculation tool only, must never replace manufacturer-approved or otherwise authoritative information, and does not determine whether an operation is safe.
