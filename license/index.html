@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stabilis Software Licence</title><style>:root{color-scheme:light dark;--bg:#f5f7fa;--panel:#fff;--text:#17212b;--muted:#52606d;--link:#1769aa;--line:#d8e0e8}
+@media(prefers-color-scheme:dark){:root{--bg:#111a23;--panel:#192633;--text:#edf2f7;--muted:#b8c4cf;--link:#6db7ef;--line:#344657}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main,footer{width:min(1060px,calc(100% - 32px));margin:auto}header{padding:36px 0 18px;border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px}a{color:var(--link)}main{padding:28px 0 44px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace}
+h1{margin:0;line-height:1.2}.subtitle{color:var(--muted);margin:.5rem 0 0}footer{padding:0 0 36px;color:var(--muted);font-size:14px}</style></head><body>
+<header><h1>Stabilis Software Licence</h1><p class="subtitle">Licence terms for the current private-audience distribution.</p>
+<nav><a href="../">Legal home</a><a href="../third-party-notices/">Third-party notices</a></nav></header>
+<main><article class="card"><pre id="document">Loading licence...</pre></article></main><footer>Published by Stabilis-Software.</footer>
+<script>fetch('../LICENSE').then(r=>{if(!r.ok)throw new Error('Unable to load licence');return r.text()}).then(t=>document.getElementById('document').textContent=t).catch(e=>document.getElementById('document').textContent=e.message)</script>
+</body></html>
