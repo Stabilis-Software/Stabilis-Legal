@@ -1,6 +1,6 @@
 STABILIS THIRD-PARTY SOFTWARE NOTICES
 
-Applies to: Stabilis 0.75 for Windows
+Applies to: Stabilis 0.76 for Windows
 Prepared: 31 August 2026
 
 Stabilis includes third-party software components. Those components are
@@ -13,7 +13,7 @@ right expressly granted under an applicable third-party licence. Inclusion of
 a third-party component does not grant any right to the proprietary Stabilis
 source code, engineering logic, user interface, documentation, or branding.
 
-The component inventory below reflects the inspected Stabilis 0.75 Windows
+The component inventory below reflects the inspected Stabilis 0.76 Windows
 MSI/MSIX build. A new inventory must be generated and reviewed whenever a
 dependency or packaged component changes.
 
@@ -105,7 +105,7 @@ binary distribution. They must not be removed by packaging, source-protection,
 or installer optimisation steps.
 
 The following sections reproduce notices that were missing or incomplete in
-the inspected Stabilis 0.75 package.
+the inspected Stabilis 0.76 package.
 
 ==========================================================================
 3. KONVA JAVASCRIPT FRAMEWORK 10.2.3
