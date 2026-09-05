@@ -1,0 +1,46 @@
+STABILIS PRIVACY POLICY
+
+Effective date: 5 September 2026
+Applies to: Stabilis 0.76 for Windows
+Publisher: Vladimir Kichukov (Vladok)
+
+1. SUMMARY
+
+Stabilis does not collect, transmit, sell, share, or use personal information for advertising or analytics.
+
+2. LOCAL PROCESSING
+
+Stabilis performs engineering calculations and renders diagrams and reports locally on the user's device. The application does not require an account or sign-in.
+
+3. PROJECT FILES
+
+Stabilis opens and saves project files only when the user selects a file through the Windows file picker. Project files contain engineering inputs and application state. They remain in the location selected by the user and are not transmitted by Stabilis. Users are responsible for deciding what information they enter and where they store or share project files.
+
+4. NETWORK, TELEMETRY AND ADVERTISING
+
+Stabilis does not send application usage, calculation inputs, project files, device identifiers, telemetry, analytics, or advertising data to the publisher or any third party. It does not contain advertising or cloud-sync functionality. Embedded application views display locally generated content and do not connect to external websites.
+
+5. PERMISSIONS
+
+Stabilis is a packaged Win32 desktop application. The MSIX package declares the runFullTrust capability so its traditional desktop executable can run at standard-user integrity. Stabilis does not use this capability to request administrator privileges, install drivers or services, or run operating-system background tasks.
+
+6. MICROSOFT STORE AND WINDOWS
+
+Microsoft Store and Windows may process diagnostic, licensing, installation, update, or account information independently of Stabilis. That processing is controlled by Microsoft and the user's Windows and Microsoft account settings and is governed by Microsoft's privacy terms.
+
+7. THIRD-PARTY COMPONENTS
+
+Stabilis includes third-party software components listed in the Third-Party Software Notices. These components are bundled for local application operation; Stabilis does not use them to transmit personal information.
+
+8. CHILDREN
+
+Stabilis is an engineering calculation application and is not directed at children. It does not knowingly collect personal information from children.
+
+9. CHANGES
+
+This policy may be updated if Stabilis functionality or data practices change. The effective date above identifies the current revision.
+
+10. CONTACT
+
+Privacy questions: stabilis.app@outlook.com
+Legal documents: https://stabilis-software.github.io/Stabilis-Legal/
