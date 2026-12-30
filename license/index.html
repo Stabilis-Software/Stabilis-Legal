@@ -10,5 +10,5 @@ h1{margin:0;line-height:1.2}.subtitle{color:var(--muted);margin:.5rem 0 0}footer
 <header><h1>Stabilis Software Licence</h1><p class="subtitle">Licence terms for the current private-audience distribution.</p>
 <nav><a href="../">Legal home</a><a href="../third-party-notices/">Third-party notices</a><a href="../privacy/">Privacy policy</a></nav></header>
 <main><article class="card"><pre id="document">Loading licence...</pre></article></main><footer>Published by Stabilis-Software.</footer>
-<script>fetch('../LICENSE').then(r=>{if(!r.ok)throw new Error('Unable to load licence');return r.text()}).then(t=>document.getElementById('document').textContent=t).catch(e=>document.getElementById('document').textContent=e.message)</script>
+<script>fetch('../LICENSE?v=0.85', {cache: 'no-store'}).then(r=>{if(!r.ok)throw new Error('Unable to load licence');return r.text()}).then(t=>document.getElementById('document').textContent=t).catch(e=>document.getElementById('document').textContent=e.message)</script>
 </body></html>

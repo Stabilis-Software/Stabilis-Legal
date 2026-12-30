@@ -10,5 +10,5 @@ h1{margin:0;line-height:1.2}.subtitle{color:var(--muted);margin:.5rem 0 0}footer
 <header><h1>Stabilis Privacy Policy</h1><p class="subtitle">Privacy information for Stabilis software.</p>
 <nav><a href="../">Legal home</a><a href="../license/">Software licence</a><a href="../third-party-notices/">Third-party notices</a></nav></header>
 <main><article class="card"><pre id="document">Loading privacy policy...</pre></article></main><footer>Published by Stabilis-Software.</footer>
-<script>fetch('../PRIVACY_POLICY.txt').then(r=>{if(!r.ok)throw new Error('Unable to load privacy policy');return r.text()}).then(t=>document.getElementById('document').textContent=t).catch(e=>document.getElementById('document').textContent=e.message)</script>
+<script>fetch('../PRIVACY_POLICY.txt?v=0.85', {cache: 'no-store'}).then(r=>{if(!r.ok)throw new Error('Unable to load privacy policy');return r.text()}).then(t=>document.getElementById('document').textContent=t).catch(e=>document.getElementById('document').textContent=e.message)</script>
 </body></html>

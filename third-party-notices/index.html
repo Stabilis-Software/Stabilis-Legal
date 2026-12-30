@@ -10,5 +10,5 @@ h1{margin:0;line-height:1.2}.subtitle{color:var(--muted);margin:.5rem 0 0}footer
 <header><h1>Third-Party Notices</h1><p class="subtitle">Third-party software notices and licence information distributed with Stabilis.</p>
 <nav><a href="../">Legal home</a><a href="../license/">Software licence</a><a href="../privacy/">Privacy policy</a></nav></header>
 <main><article class="card"><pre id="document">Loading notices...</pre></article></main><footer>Published by Stabilis-Software.</footer>
-<script>fetch('../THIRD_PARTY_NOTICES.txt').then(r=>{if(!r.ok)throw new Error('Unable to load notices');return r.text()}).then(t=>document.getElementById('document').textContent=t).catch(e=>document.getElementById('document').textContent=e.message)</script>
+<script>fetch('../THIRD_PARTY_NOTICES.txt?v=0.85', {cache: 'no-store'}).then(r=>{if(!r.ok)throw new Error('Unable to load notices');return r.text()}).then(t=>document.getElementById('document').textContent=t).catch(e=>document.getElementById('document').textContent=e.message)</script>
 </body></html>
